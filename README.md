@@ -42,6 +42,9 @@ A Machine Learning web application built with **Streamlit** that predicts whethe
 ## 🧠 Model Info
 The model is a Random Forest classifier trained on student performance data. The model, encoders, and columns are stored in `model.pkl` using Joblib.
 
+## 🌐 Live Demo
+[Try the app here](https://studentresultpredictor-jckmj2p4d8eskesqpuvjzr.streamlit.app)
+
 ## 📌 Note
 This project is for **educational and demonstration purposes only**.
 

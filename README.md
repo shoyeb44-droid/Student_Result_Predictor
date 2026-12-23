@@ -46,7 +46,8 @@ The model is a Random Forest classifier trained on student performance data. The
 [Try the app here](https://studentresultpredictor-jckmj2p4d8eskesqpuvjzr.streamlit.app)
 
 ## 🙏 Acknowledgements
-Special thanks to **[Kodi Prakash Senapati]** (https://github.com/kodigitaccount) for their guidance and support throughout this project.
+Special thanks to **[K. Prakash Senapati sir]** (https://github.com/kodigitaccount) for their guidance and support throughout this project.
+@kodigitaccount
 
 ## 📌 Note
 This project is for **educational and demonstration purposes only**.
